@@ -1,0 +1,25 @@
+footer {
+  border-top: 1px solid #eee;
+  padding: 24px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+}
+
+footer small {
+  color: #b5bbc7;
+}
+
+footer nav a {
+  margin-left: 16px;
+  color: #047c72;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
