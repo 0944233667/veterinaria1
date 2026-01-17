@@ -6,12 +6,11 @@ import './App.css';
 
 function App() {
   return (
-    <div className="app-container">
+    <div className="AppLayout">
       <Header />
-      <main className="content-area">
-        {/* Aquí es donde se renderizará Home o cualquier otra página */}
+      <section className="AppLayout-main">
         <Outlet />
-      </main>
+      </section>
       <Footer />
     </div>
   );

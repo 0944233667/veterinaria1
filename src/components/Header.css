@@ -1,58 +1,58 @@
-header {
-  background: #fff;
-  border-bottom: 4px solid #047c72;
-  padding: 16px 40px;
+.SiteHeader {
+  background: var(--white);
+  padding: 1rem 2rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  border-bottom: 4px solid var(--primary);
   position: sticky;
   top: 0;
   z-index: 100;
 }
 
-header section {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-header img {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-}
-
-header h1 {
-  font-size: 1.4rem;
-  text-transform: uppercase;
-}
-
-header p {
+.SiteHeader-logo {
   margin: 0;
-  font-size: 0.85rem;
-  color: #b5bbc7;
+  color: var(--primary);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 2rem;
+  font-weight: 800;
 }
 
-header nav {
+.SiteHeader-tagline {
+  margin: 0;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--secondary);
+  letter-spacing: 5px;
+}
+
+.SiteHeader-nav {
   display: flex;
-  flex-direction: column;
-  text-align: right;
-  gap: 2px;
+  gap: 2rem;
 }
 
-header nav a {
-  color: #047c72;
-  font-size: 0.8rem;
-  font-weight: 600;
+.SiteHeader-link {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--text);
+  text-transform: uppercase;
+  transition: color 0.2s ease;
 }
 
-@media (max-width: 600px) {
-  header {
+.SiteHeader-link:hover {
+  color: var(--primary);
+}
+
+@media (max-width: 768px) {
+  .SiteHeader {
     flex-direction: column;
-    padding: 16px;
-    gap: 12px;
+    padding: 1.5rem;
+    gap: 1.5rem;
   }
-  header nav {
-    text-align: center;
+  .SiteHeader-nav {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 }

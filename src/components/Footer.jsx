@@ -3,12 +3,13 @@ import './Footer.css';
 
 function Footer() {
   return (
-    <footer>
-      <small>© {new Date().getFullYear()} Veterinaria Cisco</small>
-      <nav>
-        <a href="#">Facebook</a>
-        <a href="#">Instagram</a>
-        <a href="#">WhatsApp</a>
+    <footer className="SiteFooter">
+      <section className="SiteFooter-copy">
+        <p>© {new Date().getFullYear()} Veterinaria Cisco - Guayaquil, Ecuador</p>
+      </section>
+      <nav className="SiteFooter-social">
+        <a href="#" className="SiteFooter-socialLink">Instagram</a>
+        <a href="#" className="SiteFooter-socialLink">Facebook</a>
       </nav>
     </footer>
   );

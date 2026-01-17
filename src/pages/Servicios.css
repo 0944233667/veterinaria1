@@ -1,0 +1,83 @@
+.Servicios-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.Servicios-header h1 {
+  font-size: 3rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+}
+
+.Servicios-header p {
+  color: var(--secondary);
+  font-size: 1.1rem;
+}
+
+.Servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem;
+}
+
+.Servicios-card {
+  background: var(--white);
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  border: 1px solid #f0f0f0;
+}
+
+.Servicios-cardImg {
+  flex: 0 0 150px;
+}
+
+.Servicios-cardImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.Servicios-cardBody {
+  padding: 1.5rem;
+}
+
+.Servicios-cardBody h3 {
+  margin: 0 0 0.8rem;
+  color: var(--primary);
+  font-size: 1.25rem;
+}
+
+.Servicios-cardBody p {
+  color: var(--secondary);
+  line-height: 1.5;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.Servicios-footer {
+  margin-top: 5rem;
+  text-align: center;
+  padding: 3rem;
+  background: #f0f7f6;
+  border-radius: 20px;
+  color: var(--primary);
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .Servicios-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .Servicios-card {
+    flex-direction: column;
+  }
+  .Servicios-cardImg {
+    flex: 0 0 180px;
+  }
+}

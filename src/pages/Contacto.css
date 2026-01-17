@@ -1,0 +1,68 @@
+.Contacto header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.Contacto h1 {
+  color: var(--primary);
+}
+
+.Contacto section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.Contacto article h3 {
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+.Contacto article p {
+  color: var(--secondary);
+  margin: 0;
+}
+
+.Contacto form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.Contacto label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--text);
+}
+
+.Contacto input, .Contacto textarea {
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+.Contacto textarea {
+  height: 120px;
+  resize: none;
+}
+
+.Contacto button {
+  background: var(--primary);
+  color: var(--white);
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+@media (max-width: 700px) {
+  .Contacto section {
+    grid-template-columns: 1fr;
+  }
+}

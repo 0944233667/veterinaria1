@@ -1,19 +1,24 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import './Header.css';
 
 function Header() {
   return (
-    <header>
-      <section>
-        <img src="logo.jpg" alt="Logo" />
-        <hgroup>
-          <h1>Veterinaria Cisco</h1>
-          <p>Tu Mejor Amigo en las Mejores Manos</p>
-        </hgroup>
+    <header className="SiteHeader">
+      <section className="SiteHeader-brand">
+        <Link to="/">
+          <hgroup>
+            <h1 className="SiteHeader-logo">Cisco</h1>
+            <p className="SiteHeader-tagline">Veterinaria</p>
+          </hgroup>
+        </Link>
       </section>
-      <nav>
-        <a href="tel:+593985911564">098 591 1564</a>
-        <a href="https://wa.me/593985911564" target="_blank">WhatsApp</a>
+      <nav className="SiteHeader-nav">
+        <Link to="/" className="SiteHeader-link">Inicio</Link>
+        <Link to="/servicios" className="SiteHeader-link">Servicios</Link>
+        <Link to="/promociones" className="SiteHeader-link">Promociones</Link>
+        <Link to="/nosotros" className="SiteHeader-link">Nosotros</Link>
+        <Link to="/contacto" className="SiteHeader-link">Contacto</Link>
       </nav>
     </header>
   );
